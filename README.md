@@ -18,7 +18,7 @@ root directory, for example one added with the `-l` argument).
 
 Siu-Hung Ng, Louisiana State University (`rng@math.lsu.edu`)
 <br> Yilong Wang[^1], Louisiana State University (`wyl@bimsa.cn`)
-<br> Samuel Wilson, Louisiana State University (`swil311@lsu.edu`)
+<br> Samuel Wilson, Louisiana State University (`snw9099@gmail.com`)
 
 [^1]: Currently at Beijing Institute of Mathematical Science and Applications (BIMSA).
 
